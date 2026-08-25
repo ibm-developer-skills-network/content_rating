@@ -1,75 +1,88 @@
-/* ImageRatingComponent.css */
-body{
-  background-color: burlywood;
-}
+  /* ImageRatingComponent.css */
+  body{
+    justify-items: center;
+    background-color: burlywood;
+  }
 
-.cont{
-  display: inline-flex;
-  flex-direction: column;
-  background-image: linear-gradient(chocolate, white, chocolate);
-  margin: 20px 20px;
-  padding: 10px 10px;
-  border: 2px solid black;
-  border-radius: 20px;
-}
-.cont:hover{
-  color: white;
-  background-image: linear-gradient(black, chocolate, black) ;
-}
-.Text-Hov:hover{
-  color: black;
-}
-
-.span-color{
-  background-color: gray;
-}
-.span-color:hover{
-  background-image: linear-gradient(rgb(40, 78, 204),black ,rgb(40, 78, 204));
-}
-.Descrip{
-  text-align: center;
-}
-.content-rating {
-    text-align: center;
-    margin-bottom: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  .cont{
+    display: inline-flex;
     flex-direction: column;
-  }
-  
-  .KrisIMG{
-    width: 120px;
-    height: 100px;
-    border-radius: 350%;
+    background-image: linear-gradient(chocolate, white, chocolate);
+    margin: 20px 20px;
+    padding: 18px 18px;
     border: 2px solid black;
+    border-radius: 20px;
   }
-  .KrisIMG:hover{
-    border-color: cyan;
+  .cont:hover{
+    color: white;
+    background-image: linear-gradient(black, chocolate, black) ;
   }
-  .rating-buttons {
-    margin-top: 10px;
+  .Text-Hov:hover{
+    color: black;
   }
-  
-  .like-button,
-  .dislike-button {
-    padding: 10px 20px;
-    margin: 0 10px;
-    font-size: 16px;
-    cursor: pointer;
-    border: none;
-    border-radius: 5px;
-    background-color: #3498db;
-    color: #fff;
-    transition: background-color 0.3s;
+
+  .span-color{
+    background-color: gray;
   }
-  
-  .like-button:hover,
-  .dislike-button:hover {
-    background-color: #2980b9;
+  .span-color:hover{
+    background-image: linear-gradient(rgb(40, 78, 204),black ,rgb(40, 78, 204));
   }
-  
-  #reactInfo{
-    max-width: 400px;
-    text-align: justify;
+  .Descrip{
+    text-align: center;
   }
+  .content-rating {
+      text-align: center;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    
+    .KrisIMG{
+      align-self: center;
+      width: 120px;
+      height: 100px;
+      border-radius: 350%;
+      border: 2px solid black;
+    }
+    .KrisIMG:hover{
+      border-color: cyan;
+    }
+    .rating-buttons {
+      margin-top: 10px;
+    }
+    
+    .like-button,
+    .dislike-button {
+      padding: 10px 20px;
+      margin: 0 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #3498db;
+      color: #fff;
+      transition: background-color 0.3s;
+    }
+    
+    .like-button:hover,
+    .dislike-button:hover {
+      background-color: #2980b9;
+    }
+    
+    .like-button:active,
+    .dislike-button:active{
+      background-image: linear-gradient(black, cyan, black);
+      color: black;
+      font-weight: bold;
+    }
+    #reactInfo{
+      max-width: 400px;
+      text-align: justify;
+    }
+
+    #reactInfo:hover{
+      color: black;
+      font-weight: bold;
+    }
