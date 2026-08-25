@@ -1,5 +1,34 @@
 /* ImageRatingComponent.css */
+body{
+  background-color: burlywood;
+}
 
+.cont{
+  display: inline-flex;
+  flex-direction: column;
+  background-image: linear-gradient(chocolate, white, chocolate);
+  margin: 20px 20px;
+  padding: 10px 10px;
+  border: 2px solid black;
+  border-radius: 20px;
+}
+.cont:hover{
+  color: white;
+  background-image: linear-gradient(black, chocolate, black) ;
+}
+.Text-Hov:hover{
+  color: black;
+}
+
+.span-color{
+  background-color: gray;
+}
+.span-color:hover{
+  background-image: linear-gradient(rgb(40, 78, 204),black ,rgb(40, 78, 204));
+}
+.Descrip{
+  text-align: center;
+}
 .content-rating {
     text-align: center;
     margin-bottom: 20px;
@@ -9,13 +38,15 @@
     flex-direction: column;
   }
   
-  .image {
-    max-width: 100%;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  .KrisIMG{
+    width: 120px;
+    height: 100px;
+    border-radius: 350%;
+    border: 2px solid black;
   }
-  
+  .KrisIMG:hover{
+    border-color: cyan;
+  }
   .rating-buttons {
     margin-top: 10px;
   }
