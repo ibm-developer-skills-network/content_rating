@@ -24,7 +24,9 @@ class ContentRating extends Component {
     return (
       <>
         <div className='cont'>
+          {/*
           <img src="src\Components\Kris.jpg" className='KrisIMG' alt="KriShan" />
+          */}
           <div className='Text-Hov'>
             <h1>Kristian Carl D. Amosco (BSIT 3A)</h1>
           </div>
